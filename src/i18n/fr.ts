@@ -1,0 +1,175 @@
+import type { Dictionary } from "./en";
+
+export const fr: Dictionary = {
+  meta: {
+    title: "Masroufy — Votre Budget, planifié semaine par semaine",
+    description:
+      "Masroufy transforme votre revenu mensuel en plan de dépenses hebdomadaire. Voyez ce qu’il vous reste à dépenser, par jour et par catégorie, et faites grandir votre épargne.",
+  },
+  unit: "TND",
+  nav: {
+    how: "Comment ça marche",
+    features: "Fonctionnalités",
+    plans: "Bons plans",
+    pricing: "Tarifs",
+    getStarted: "Commencer",
+    main: "Principale",
+    language: "Langue",
+  },
+  hero: {
+    tag: "Le budget pensé pour la Tunisie",
+    title: ["Votre ", "Budget", ",", "planifié semaine", "par semaine."],
+    body: "Indiquez à Masroufy ce que vous gagnez. Il estime vos charges fixes, puis vous montre ce qu’il vous reste à dépenser cette semaine, par jour et par catégorie.",
+    ctaPrimary: "Commencer gratuitement",
+    ctaSecondary: "Voir comment ça marche",
+    note: "Gratuit pour toujours. En English, Français et العربية.",
+    thisWeek: "Cette semaine",
+    weekOf: "Semaine 2 sur 5",
+    left: "TND restants",
+    ofBudget: "sur 260",
+    daily: "Dépenses du jour vs limite",
+    limit: "limite 37 TND",
+    days: ["Lun", "Mar", "Mer", "Jeu", "Ven", "Sam", "Dim"],
+    today: "Aujourd’hui",
+    canSpend: "Vous pouvez dépenser 37 TND aujourd’hui",
+    roundUp: "Arrondi",
+    roundUpSaved: "+4 TND épargnés cette semaine",
+  },
+  how: {
+    eyebrow: "Comment ça marche",
+    title: "Du jour de paie au plan hebdomadaire, en trois étapes.",
+    steps: [
+      {
+        title: "Indiquez vos revenus",
+        body: "Ajoutez votre revenu mensuel et choisissez le profil qui vous ressemble : étudiant, célibataire, couple, famille, retraité ou freelance.",
+      },
+      {
+        title: "Vérifiez vos charges fixes",
+        body: "Répondez à quelques questions sur le logement, le transport et les sorties. Masroufy estime vos factures à partir des prix tunisiens. Modifiez ou retirez celles que vous voulez.",
+      },
+      {
+        title: "Dépensez avec une limite hebdo",
+        body: "Ce qui reste après les factures est réparti sur les semaines du mois. Chaque jour, vous voyez ce que vous pouvez encore dépenser.",
+      },
+    ],
+  },
+  features: {
+    of: "sur",
+    planner: {
+      eyebrow: "Planning hebdo",
+      title: "Une limite par catégorie, remise à zéro chaque lundi.",
+      body: "Alimentation, transport, café et sorties ont chacun leur limite hebdomadaire. Masroufy vous prévient quand l’une est dépassée, et un score de santé de 0 à 100 montre comment se porte tout le budget.",
+      cardTitle: "Limites par catégorie · semaine",
+      categories: ["Alimentation", "Transport", "Café", "Sorties"],
+      overTitle: "Café dépasse sa limite",
+      overBody: "34 sur 30 TND cette semaine",
+    },
+    quick: {
+      eyebrow: "Ajout rapide",
+      title: "Notez une dépense en quelques secondes, même hors ligne.",
+      body: "Un geste pour un café, un trajet en bus ou un déjeuner. Avant d’enregistrer, vous voyez l’effet de la dépense sur votre semaine. Pas de réseau ? Elle reste sur votre téléphone et se synchronise plus tard.",
+      cardTitle: "Nouvelle dépense",
+      quickAdd: "Ajout rapide",
+      chips: ["Café", "Bus", "Déjeuner", "Taxi"],
+      impact: "Semaine 2 après : 138,500 TND restants",
+      offline: "Fonctionne hors ligne · synchro automatique",
+    },
+    savings: {
+      eyebrow: "Épargne",
+      title: "Une épargne qui grandit avec la petite monnaie.",
+      body: "Fixez un objectif avec un montant et une échéance. L’arrondi envoie la petite monnaie de chaque dépense vers l’épargne, et Masroufy suggère un montant à mettre de côté chaque mois, entre 10 et 20 % de ce qui reste après les factures.",
+      goal: "Objectif · Voyage d’été",
+      ofTarget: "sur 1 200 TND",
+      milestone: "Palier atteint : 75 %",
+      suggested: "Suggestion du mois",
+      suggestion: "Épargnez 150 TND (15 %)",
+      apply: "Appliquer",
+    },
+  },
+  plans: {
+    eyebrow: "Bons plans",
+    title: "Sortir sans faire exploser la semaine.",
+    body: "Cafés, sorties et soirées près de vous, chacun comparé à ce qu’il vous reste cette semaine.",
+    cards: [
+      {
+        title: "Dans votre budget",
+        body: "Chaque lieu indique la dépense moyenne par personne et s’il rentre dans le budget de la semaine. Parcourez par distance ou par zone.",
+        tag: "~12 TND / personne · Dans votre budget",
+      },
+      {
+        title: "Réservez, puis notez-le",
+        body: "Itinéraire, appel ou réservation d’une table depuis l’app. Une fois sur place, un geste ajoute la sortie à vos dépenses.",
+        tag: "J’y suis allé — l’ajouter",
+      },
+      {
+        title: "Des pièces pour les bonnes habitudes",
+        body: "Gagnez des pièces avec le check-in quotidien, les jours sans dépense, les séries et les tickets scannés. Ouvrez un Coin Drop chaque semaine et utilisez vos pièces chez nos partenaires.",
+        tag: "Jour sans dépense · série maintenue",
+      },
+    ],
+  },
+  madeFor: {
+    eyebrow: "Pensé pour ici",
+    title: "Conçu autour de la façon dont on gagne et dépense en Tunisie.",
+    cards: [
+      {
+        title: "Votre foyer, votre plan",
+        body: "Les estimations suivent votre ville, la taille de votre foyer et vos revenus : un étudiant et une famille de cinq n’ont pas le même plan.",
+        tags: ["Étudiant", "Célibataire", "Couple", "Famille", "Retraité", "Freelance"],
+      },
+      {
+        title: "Trois langues",
+        body: "Passez de l’anglais au français ou à l’arabe à tout moment. En arabe, toute l’app se lit de droite à gauche.",
+        tags: ["English", "Français", "العربية"],
+      },
+      {
+        title: "Vos données restent les vôtres",
+        body: "Exportez tout en CSV ou en PDF, ou supprimez définitivement votre compte. Protégez-le avec la validation en deux étapes et le verrouillage de l’app.",
+        tags: ["Export", "Suppression du compte", "Validation en deux étapes"],
+      },
+    ],
+  },
+  pricing: {
+    eyebrow: "Tarifs",
+    title: "Gratuit pour toujours. Le VIP quand vous voulez plus.",
+    free: {
+      name: "Gratuit",
+      body: "Tout ce qu’il faut pour planifier votre mois.",
+      items: [
+        "Plan hebdomadaire avec limites par jour et par catégorie",
+        "Charges fixes estimées et rappels d’échéance",
+        "Saisie rapide des dépenses, même hors ligne",
+        "Analyses par catégorie et d’une semaine à l’autre",
+        "Bons plans, pièces et récompenses",
+      ],
+      cta: "Commencer gratuitement",
+    },
+    vip: {
+      name: "Masroufy VIP",
+      tag: "Offert pendant le lancement",
+      perMonth: "TND / mois",
+      orYear: (price) => `ou ${price} TND / an`,
+      body: "Tous les avantages VIP sont ouverts à tous les membres aujourd’hui, sans rien payer.",
+      items: [
+        "Les outils Épargne : objectifs, arrondi et suggestions",
+        "Offres réservées aux VIP chez nos partenaires",
+        "Votre réservation est vue en premier, marquée VIP",
+        "Plus de pièces sur chaque ticket scanné",
+        "Alertes de palier et courbes de croissance de l’épargne",
+      ],
+      cta: "Devenir VIP",
+    },
+  },
+  get: {
+    title: "Sachez ce que vous pouvez dépenser avant de le dépenser.",
+    body: "Configurez votre budget en quelques minutes. Votre premier plan hebdomadaire est prêt dès que vous ajoutez vos revenus.",
+    ios: "Télécharger pour iPhone",
+    android: "Télécharger pour Android",
+  },
+  footer: {
+    tagline: "« Mes dépenses », en arabe tunisien.",
+    nav: "Pied de page",
+    privacy: "Politique de confidentialité",
+    contact: "Contact",
+  },
+};
