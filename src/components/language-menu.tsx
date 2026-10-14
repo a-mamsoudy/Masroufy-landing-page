@@ -74,7 +74,7 @@ export function LanguageMenu({ current, label }: { current: Locale; label: strin
           {locales.map((locale) => (
             <li key={locale}>
               <a
-                href={`/${locale}`}
+                href={`/${locale}/`}
                 lang={locale}
                 aria-current={locale === current ? "page" : undefined}
                 className={`flex min-h-10 items-center justify-between gap-3 rounded-full px-3.5 text-sm font-medium transition-colors ${

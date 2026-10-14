@@ -1,0 +1,11 @@
+// Cloudflare Workers: serves the static site that `npm run build` writes to out/.
+// "name" must match the Worker's name in the Cloudflare dashboard.
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "masroufy-landing-page",
+  "compatibility_date": "2025-09-01",
+  "assets": {
+    "directory": "./out",
+    "not_found_handling": "404-page"
+  }
+}

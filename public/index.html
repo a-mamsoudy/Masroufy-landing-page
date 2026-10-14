@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Masroufy</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/icon.svg">
+<script>
+  // Open the page in the visitor's language: Arabic, French, else English
+  (function () {
+    var langs = navigator.languages || [navigator.language || ""];
+    var pick = "en";
+    for (var i = 0; i < langs.length; i++) {
+      var code = String(langs[i]).slice(0, 2).toLowerCase();
+      if (code === "ar" || code === "fr" || code === "en") { pick = code; break; }
+    }
+    location.replace("/" + pick + "/");
+  })();
+</script>
+<noscript><meta http-equiv="refresh" content="0; url=/en/"></noscript>
+</head>
+<body>
+<p><a href="/en/">English</a> · <a href="/fr/">Français</a> · <a href="/ar/" lang="ar">العربية</a></p>
+</body>
+</html>
