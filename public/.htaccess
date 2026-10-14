@@ -19,8 +19,7 @@ ErrorDocument 404 /404.html
   </FilesMatch>
 </IfModule>
 
-# Once https://masroufy.tn works (SSL certificate active on the hosting), remove the # on the
-# three lines below to send every visitor to https://. Before that, they would break the site.
-# RewriteEngine On
-# RewriteCond %{HTTPS} off
-# RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+# Send every visitor to https:// (the hosting's SSL certificate is active)
+RewriteEngine On
+RewriteCond %{HTTPS} off
+RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
