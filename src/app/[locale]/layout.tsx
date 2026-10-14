@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import { Cairo, Fraunces, Hanken_Grotesk } from "next/font/google";
 import { notFound } from "next/navigation";
-import { dirOf, getDictionary, isLocale, locales } from "@/i18n";
+import { dirOf, getDictionary, isLocale, locales, type Locale } from "@/i18n";
+import { siteUrl } from "@/lib/site";
 import "../globals.css";
 
 const display = Fraunces({
@@ -29,6 +30,8 @@ const arabic = Cairo({
 
 type Props = { params: Promise<{ locale: string }> };
 
+const ogLocale: Record<Locale, string> = { en: "en_US", fr: "fr_FR", ar: "ar_TN" };
+
 export const dynamicParams = false;
 
 export function generateStaticParams() {
@@ -40,9 +43,24 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!isLocale(locale)) return {};
   const { meta } = getDictionary(locale);
   return {
+    metadataBase: new URL(siteUrl),
     title: meta.title,
     description: meta.description,
-    alternates: { languages: Object.fromEntries(locales.map((l) => [l, `/${l}`])) },
+    alternates: {
+      canonical: `/${locale}/`,
+      languages: { ...Object.fromEntries(locales.map((l) => [l, `/${l}/`])), "x-default": "/" },
+    },
+    // Link previews (WhatsApp, Facebook, LinkedIn, X). The image is opengraph-image.tsx beside this file.
+    openGraph: {
+      type: "website",
+      siteName: "Masroufy",
+      title: meta.title,
+      description: meta.description,
+      url: `/${locale}/`,
+      locale: ogLocale[locale],
+      alternateLocale: locales.filter((l) => l !== locale).map((l) => ogLocale[l]),
+    },
+    twitter: { card: "summary_large_image", title: meta.title, description: meta.description },
   };
 }
 

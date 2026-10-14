@@ -1,0 +1,7 @@
+# Cloudflare: the link-preview images are built as files without an extension
+/en/opengraph-image
+  Content-Type: image/png
+/fr/opengraph-image
+  Content-Type: image/png
+/ar/opengraph-image
+  Content-Type: image/png

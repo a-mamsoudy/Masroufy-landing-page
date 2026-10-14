@@ -1,3 +1,7 @@
+// Public address of the site, used in link previews, the sitemap and canonical links.
+// Change it to "https://masroufy.tn" once the domain is attached in Cloudflare.
+export const siteUrl = "https://masroufy-landing-page.aimermasmoudi1.workers.dev";
+
 // Links that are not known yet. Replace the "#get" / "#top" values with the real URLs.
 export const links = {
   appStore: "#get",
