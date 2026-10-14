@@ -1,3 +1,0 @@
-# Files in out/ that Cloudflare should not publish (.htaccess is only for the OVH hosting)
-.htaccess
-.assetsignore

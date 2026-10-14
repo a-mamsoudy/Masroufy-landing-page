@@ -1,8 +1,8 @@
 import type { NextConfig } from "next";
 
-// `npm run build` writes a static site to out/ (plain HTML, CSS, JS and fonts) to upload to the
-// OVH web hosting. The bare domain is sent to a language by public/index.html in production,
-// and by this redirect in `npm run dev`, which has no static export.
+// `npm run build` writes a static site to out/ (plain HTML, CSS, JS and fonts), which Cloudflare
+// serves (wrangler.jsonc). The bare domain is sent to a language by public/index.html in
+// production, and by this redirect in `npm run dev`, which has no static export.
 const nextConfig: NextConfig =
   process.env.NODE_ENV === "development"
     ? {
@@ -12,7 +12,7 @@ const nextConfig: NextConfig =
       }
     : {
         output: "export",
-        trailingSlash: true, // /fr/ is the folder fr/index.html, which Apache serves as is
+        trailingSlash: true, // /fr/ is the folder fr/index.html
       };
 
 export default nextConfig;
