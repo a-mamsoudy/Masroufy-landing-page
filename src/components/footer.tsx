@@ -7,6 +7,7 @@ export function Footer({ t, nav }: { t: Dictionary["footer"]; nav: Dictionary["n
     { href: "#how", label: nav.how },
     { href: "#features", label: nav.features },
     { href: "#pricing", label: nav.pricing },
+    { href: "#business", label: nav.business },
     { href: links.privacy, label: t.privacy },
     { href: links.contact, label: t.contact },
   ];

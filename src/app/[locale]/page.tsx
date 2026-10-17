@@ -1,4 +1,5 @@
 import { notFound } from "next/navigation";
+import { Business } from "@/components/business";
 import { Features } from "@/components/features";
 import { Footer } from "@/components/footer";
 import { GetApp } from "@/components/get-app";
@@ -25,6 +26,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
         <MadeFor t={t.madeFor} />
         <Pricing t={t.pricing} unit={t.unit} />
         <GetApp t={t.get} />
+        <Business t={t.business} locale={locale} />
       </main>
       <Footer t={t.footer} nav={t.nav} />
     </>

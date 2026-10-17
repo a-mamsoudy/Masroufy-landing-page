@@ -9,6 +9,7 @@ export function Header({ t, locale }: { t: Dictionary["nav"]; locale: Locale }) 
     { href: "#features", label: t.features },
     { href: "#plans", label: t.plans },
     { href: "#pricing", label: t.pricing },
+    { href: "#business", label: t.business },
   ];
   return (
     <header className="bg-paper px-6 py-4">
