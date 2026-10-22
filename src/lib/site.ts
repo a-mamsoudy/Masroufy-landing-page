@@ -18,5 +18,6 @@ export const links = {
   contact: `mailto:${contactEmail}`,
 };
 
-// Same prices as the app's fallback (Masroufy Mobile interface/src/lib/meta.ts)
-export const vip = { monthly: 6, yearly: 60 };
+// VIP prices in TND: the backend's subscription_plans (premium_monthly / premium_yearly), as in the
+// app's fallback (Masroufy Mobile interface/src/lib/meta.ts). Change them in all three places.
+export const vip = { monthly: 9.9, yearly: 89 };

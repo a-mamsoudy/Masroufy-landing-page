@@ -149,6 +149,8 @@ export const en = {
       name: "Masroufy VIP",
       tag: "Free during the launch",
       perMonth: "TND / month",
+      /** How a price is written: 9.9 */
+      price: (price: number) => String(price),
       orYear: (price: number) => `or ${price} TND / year`,
       body: "Every VIP advantage is open to all members today, at no cost.",
       items: [

@@ -149,6 +149,7 @@ export const ar: Dictionary = {
       name: "مصروفي VIP",
       tag: "مجاني خلال فترة الانطلاق",
       perMonth: "د.ت / شهر",
+      price: (price) => String(price),
       orYear: (price) => `أو ${price} د.ت / سنة`,
       body: "كل مزايا VIP متاحة اليوم لجميع الأعضاء، دون أي مقابل.",
       items: [

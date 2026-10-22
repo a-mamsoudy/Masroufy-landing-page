@@ -149,7 +149,8 @@ export const fr: Dictionary = {
       name: "Masroufy VIP",
       tag: "Offert pendant le lancement",
       perMonth: "TND / mois",
-      orYear: (price) => `ou ${price} TND / an`,
+      price: (price) => String(price).replace(".", ","),
+      orYear: (price) => `ou ${String(price).replace(".", ",")} TND / an`,
       body: "Tous les avantages VIP sont ouverts à tous les membres aujourd’hui, sans rien payer.",
       items: [
         "Les outils Épargne : objectifs, arrondi et suggestions",

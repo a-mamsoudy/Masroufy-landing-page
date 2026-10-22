@@ -42,7 +42,7 @@ export function Pricing({ t, unit }: { t: Dictionary["pricing"]; unit: string })
               <Pill className="bg-coin text-black">{t.vip.tag}</Pill>
             </div>
             <div className="flex flex-wrap items-baseline gap-x-2.5 gap-y-1.5">
-              <div className="display text-[72px] leading-[0.9]">{vip.monthly}</div>
+              <div className="display text-[72px] leading-[0.9]">{t.vip.price(vip.monthly)}</div>
               <div className="text-lg font-medium">{t.vip.perMonth}</div>
               <div className="text-brand-soft">{t.vip.orYear(vip.yearly)}</div>
             </div>
