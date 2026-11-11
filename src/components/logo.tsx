@@ -1,32 +1,14 @@
 import { useId } from "react";
+import { logoInner } from "@/components/logo-art";
 
 /**
- * Masroufy mark (same as the mobile app icon): a rounded M — the pocket — with an amber coin dropping into it.
- * Source files: Masroufy Mobile interface/assets/brand.
+ * Masroufy mark (same as the mobile app icon): a rounded M folded like a banknote, with a silver dinar
+ * (olive and wheat around a big 1) dropping into it. The drawing is in logo-art.ts.
  */
 export function LogoMark({ size = 32 }: { size?: number }) {
-  const gradient = `masroufy-g-${useId().replace(/:/g, "")}`;
-  return (
-    <svg width={size} height={size} viewBox="0 0 100 100" aria-hidden="true">
-      <defs>
-        <linearGradient id={gradient} x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0" stopColor="#0F766E" />
-          <stop offset="1" stopColor="#134E4A" />
-        </linearGradient>
-      </defs>
-      <rect width="100" height="100" rx="24" fill={`url(#${gradient})`} />
-      <path
-        d="M27 73 V36 L50 59 L73 36 V73"
-        fill="none"
-        stroke="#FFFFFF"
-        strokeWidth="11"
-        strokeLinecap="round"
-        strokeLinejoin="round"
-      />
-      <circle cx="50" cy="27" r="8.5" fill="#F59E0B" />
-      <path d="M50 23.5 V30.5" stroke="#B45309" strokeWidth="2.4" strokeLinecap="round" opacity="0.55" />
-    </svg>
-  );
+  const prefix = `ml${useId().replace(/[^a-zA-Z0-9]/g, "")}`;
+  // The drawing is our own fixed text (no user input), so writing it in directly is safe.
+  return <svg width={size} height={size} viewBox="0 0 100 100" aria-hidden="true" dangerouslySetInnerHTML={{ __html: logoInner(prefix) }} />;
 }
 
 export function Logo() {

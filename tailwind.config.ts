@@ -6,7 +6,7 @@ const config: Config = {
     extend: {
       colors: {
         // Same values as the app (Masroufy Mobile interface/src/theme/index.ts)
-        brand: { DEFAULT: "#0F766E", dark: "#134E4A", soft: "#CCFBF1" },
+        brand: { DEFAULT: "#0D9488", dark: "#0A6470", soft: "#CCFBF1" },
         coin: { DEFAULT: "#F59E0B", soft: "#FEF3C7", dark: "#B45309" },
         over: { DEFAULT: "#E11D48", soft: "#FFE4E6", ink: "#9F1239" },
         // The sage zone every section sits in

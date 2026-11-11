@@ -1,5 +1,6 @@
 import { ImageResponse } from "next/og";
 import { getDictionary, isLocale, locales } from "@/i18n";
+import { logoInner } from "@/components/logo-art";
 
 // The picture shown when a page is shared (WhatsApp, Facebook, LinkedIn, X), made at build time.
 export const size = { width: 1200, height: 630 };
@@ -16,10 +17,14 @@ const C = {
   paper: "#FFFFFF",
   ink: "#134E4A",
   ink2: "#242423",
-  brand: "#0F766E",
+  brand: "#0D9488",
   coin: "#F59E0B",
   over: "#E11D48",
 };
+
+const LOGO_SRC = `data:image/svg+xml;base64,${Buffer.from(
+  `<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 100 100">${logoInner("og")}</svg>`,
+).toString("base64")}`;
 
 /** Downloads one Google font as TrueType (the format the image renderer reads), only the glyphs needed. */
 async function googleFont(query: string, text: string) {
@@ -75,18 +80,8 @@ export default async function Image({ params }: { params: Promise<{ locale: stri
           {/* Left: logo and headline */}
           <div style={{ flex: 1, display: "flex", flexDirection: "column", justifyContent: "space-between", height: "100%" }}>
             <div style={{ display: "flex", alignItems: "center", gap: 16 }}>
-              <svg width="64" height="64" viewBox="0 0 100 100">
-                <rect width="100" height="100" rx="24" fill={C.brand} />
-                <path
-                  d="M27 73 V36 L50 59 L73 36 V73"
-                  fill="none"
-                  stroke="#FFFFFF"
-                  strokeWidth="11"
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                />
-                <circle cx="50" cy="27" r="8.5" fill={C.coin} />
-              </svg>
+              {/* The full logo (gradients, the coin's relief) as a picture: the renderer draws an SVG image faithfully. */}
+              <img width={64} height={64} src={LOGO_SRC} alt="" />
               <div style={{ fontSize: 36, color: C.ink, fontWeight: 500 }}>Masroufy</div>
             </div>
 
