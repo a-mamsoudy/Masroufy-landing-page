@@ -10,11 +10,10 @@ export const contactEmail = "contact@masroufy.tn";
 const defaultApi = process.env.NODE_ENV === "development" ? "http://localhost:4000" : "https://masroufy-api.loca.lt";
 export const apiUrl = (process.env.NEXT_PUBLIC_API_URL || defaultApi).replace(/\/+$/, "");
 
-// Links that are not known yet still use "#get" / "#top": replace them with the real URLs.
+// Links that are not known yet still use "#get": replace them with the real URLs.
 export const links = {
   appStore: "#get",
   googlePlay: "#get",
-  privacy: "#top",
   contact: `mailto:${contactEmail}`,
 };
 

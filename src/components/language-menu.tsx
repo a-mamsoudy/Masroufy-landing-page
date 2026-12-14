@@ -6,7 +6,8 @@ import { localeNames, locales, type Locale } from "@/i18n";
 // What the closed button shows; the open list spells each language out
 const short: Record<Locale, string> = { en: "EN", fr: "FR", ar: "ع" };
 
-export function LanguageMenu({ current, label }: { current: Locale; label: string }) {
+/** `path`: the page to open in the chosen language, after /{locale}/ (the home page when empty). */
+export function LanguageMenu({ current, label, path = "" }: { current: Locale; label: string; path?: string }) {
   const [open, setOpen] = useState(false);
   const root = useRef<HTMLDivElement>(null);
 
@@ -74,7 +75,7 @@ export function LanguageMenu({ current, label }: { current: Locale; label: strin
           {locales.map((locale) => (
             <li key={locale}>
               <a
-                href={`/${locale}/`}
+                href={`/${locale}/${path}`}
                 lang={locale}
                 aria-current={locale === current ? "page" : undefined}
                 className={`flex min-h-10 items-center justify-between gap-3 rounded-full px-3.5 text-sm font-medium transition-colors ${
