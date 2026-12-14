@@ -258,6 +258,7 @@ export const fr: Dictionary = {
     tagline: "« Mes dépenses », en arabe tunisien.",
     nav: "Pied de page",
     privacy: "Politique de confidentialité",
+    terms: "Conditions d’utilisation",
     contact: "Contact",
   },
 };

@@ -257,6 +257,7 @@ export const ar: Dictionary = {
     tagline: "مصاريفك، مخططة أسبوعًا بأسبوع.",
     nav: "التذييل",
     privacy: "سياسة الخصوصية",
+    terms: "شروط الاستخدام",
     contact: "اتصل بنا",
   },
 };

@@ -260,6 +260,7 @@ export const en = {
     tagline: "My spending, in Tunisian Arabic.",
     nav: "Footer",
     privacy: "Privacy policy",
+    terms: "Terms of service",
     contact: "Contact",
   },
 };

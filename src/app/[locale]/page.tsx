@@ -28,7 +28,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
         <GetApp t={t.get} />
         <Business t={t.business} locale={locale} />
       </main>
-      <Footer t={t.footer} nav={t.nav} />
+      <Footer t={t.footer} nav={t.nav} locale={locale} />
     </>
   );
 }

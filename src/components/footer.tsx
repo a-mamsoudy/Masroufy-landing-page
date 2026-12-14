@@ -1,14 +1,17 @@
-import type { Dictionary } from "@/i18n";
+import type { Dictionary, Locale } from "@/i18n";
 import { links } from "@/lib/site";
 import { LogoMark } from "./logo";
 
-export function Footer({ t, nav }: { t: Dictionary["footer"]; nav: Dictionary["nav"] }) {
+export function Footer({ t, nav, locale }: { t: Dictionary["footer"]; nav: Dictionary["nav"]; locale: Locale }) {
+  // The home page's sections by full path, so the links also work from the legal pages
+  const home = `/${locale}/`;
   const footerLinks = [
-    { href: "#how", label: nav.how },
-    { href: "#features", label: nav.features },
-    { href: "#pricing", label: nav.pricing },
-    { href: "#business", label: nav.business },
-    { href: links.privacy, label: t.privacy },
+    { href: `${home}#how`, label: nav.how },
+    { href: `${home}#features`, label: nav.features },
+    { href: `${home}#pricing`, label: nav.pricing },
+    { href: `${home}#business`, label: nav.business },
+    { href: `${home}privacy/`, label: t.privacy },
+    { href: `${home}terms/`, label: t.terms },
     { href: links.contact, label: t.contact },
   ];
   return (

@@ -11,9 +11,9 @@ export function LogoMark({ size = 32 }: { size?: number }) {
   return <svg width={size} height={size} viewBox="0 0 100 100" aria-hidden="true" dangerouslySetInnerHTML={{ __html: logoInner(prefix) }} />;
 }
 
-export function Logo() {
+export function Logo({ href = "#top" }: { href?: string }) {
   return (
-    <a href="#top" className="inline-flex min-h-11 items-center gap-2.5 text-ink">
+    <a href={href} className="inline-flex min-h-11 items-center gap-2.5 text-ink">
       <LogoMark />
       <span className="text-xl font-semibold tracking-[-0.01em]">Masroufy</span>
     </a>
